@@ -1,0 +1,10 @@
+_pycache_/
+*.pyc
+
+checkpoints/
+*.pth
+
+dataset/
+
+.idea/
+.vscode/
